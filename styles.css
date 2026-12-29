@@ -262,10 +262,12 @@ figcaption { display: flex; align-items: center; gap: 12px; margin-top: 30px; pa
 .price strong { font-family: Manrope; font-size: 2.15rem; letter-spacing: -.04em; }
 .price span { color: var(--ink-soft); }
 .price-description { margin: 0; color: var(--ink-soft); }
+.price-total { margin: 8px 0 0; color: var(--ink-soft); font-size: .92rem; }
 .price-featured .price-description { color: var(--green); font-weight: 800; }
 .price-benefits { flex: 1; list-style: none; margin: 26px 0 30px; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .price-benefits li { padding: 6px 0; font-weight: 600; }
 .price-card .button { width: 100%; }
+.plan-buy { align-self: center; margin-top: 10px; padding: 10px 14px; color: var(--terracotta-dark); font-size: .92rem; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 .checkout-button[disabled] { opacity: .7; cursor: wait; transform: none; }
 
 .guarantee-section { padding: 16px 0 var(--space-section); background: var(--paper-2); }
@@ -357,6 +359,7 @@ figcaption { display: flex; align-items: center; gap: 12px; margin-top: 30px; pa
   .pain-card, .steps-grid li { padding: 24px; }
   .story-grid, .faq-grid { grid-template-columns: 1fr; gap: var(--space-block); }
   .demo-screen { aspect-ratio: 4 / 3; }
+  .demo-frame.has-video .demo-screen { aspect-ratio: 16 / 10; }
   .demo-mockup { grid-template-columns: 1fr; }
   .demo-mock-side { display: none; }
   .demo-mock-main { padding: 20px; gap: 14px; }
@@ -390,6 +393,10 @@ figcaption { display: flex; align-items: center; gap: 12px; margin-top: 30px; pa
   .demo-frame { padding: 6px; border-radius: 20px; }
   .demo-window-bar { padding: 5px 8px 8px; }
   .demo-screen { aspect-ratio: 3 / 4; border-radius: 14px; }
+  .has-video .demo-screen { border-radius: 10px; }
+  .has-video .demo-cover-title, .has-video .demo-cover-text { display: none; }
+  .has-video .demo-cover-panel { border: 0; background: none; padding: 0; box-shadow: none; }
+  .has-video:not(.is-playing) .demo-toggle { display: none; }
   .demo-cover-title { font-size: .7rem; }
   .demo-cover-panel { padding: 22px 18px; border-radius: 18px; }
   .demo-mock-rows div { grid-template-columns: 30px 1fr 56px; }
