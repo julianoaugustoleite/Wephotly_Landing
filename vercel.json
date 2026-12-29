@@ -1,4 +1,10 @@
 {
+  "redirects": [
+    { "source": "/termos-de-uso.html", "destination": "https://app.wephotly.com/termos-de-uso", "permanent": false },
+    { "source": "/termos-de-uso", "destination": "https://app.wephotly.com/termos-de-uso", "permanent": false },
+    { "source": "/politica-de-privacidade.html", "destination": "https://app.wephotly.com/politica-de-privacidade", "permanent": false },
+    { "source": "/politica-de-privacidade", "destination": "https://app.wephotly.com/politica-de-privacidade", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/images/(.*)",
